@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-image: url("img/bg1.jpg");
+  min-height: 100vh;
+  overflow: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header h4 {
+  color: #2c3e50;
+  font-weight: 700;
+  font-size: 2.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-main {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+.searchInputBox {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  flex: 1;
+  min-width: 250px;
+  max-width: 400px;
+  background: #f8f9fa;
+  color: #2c3e50;
+  font-weight: 500;
+  border: 2px solid #e0e0e0;
+  font-size: 1.2rem;
+  border-radius: 15px;
+  padding: 15px 20px;
+  text-align: center;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input-box:focus {
+  border-color: #3498db;
+  background: #fff;
+  box-shadow: 0 0 15px rgba(52, 152, 219, 0.3);
+}
+
+.search-btn {
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.weather-body {
+  display: none;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.weather-card-simple {
+  background: linear-gradient(135deg, #e74c3c 0%, #e67e22 100%);
+  color: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.city-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.city-title i {
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.weather-status {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+.temp-main {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 30px 0;
+}
+
+.temp-main i {
+  font-size: 2.5rem;
+  margin-right: 15px;
+}
+
+.weather-info {
+  margin: 30px 0;
+  font-size: 1.3rem;
+  line-height: 2.2;
+}
+
+.weather-info p {
+  margin: 10px 0;
+}
+
+.tabs-simple {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.tab-simple {
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-simple:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.tab-simple.active {
+  background: white;
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.hourly-simple {
+  margin-top: 30px;
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.hour-item {
+  min-width: 80px;
+  text-align: center;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.hour-temp {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hour-time {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+@media screen and (max-width: 800px) {
+  .app-main {
+    padding: 20px;
+  }
+  
+  .city-title {
+    font-size: 1.8rem;
+  }
+  
+  .temp-main {
+    font-size: 2.5rem;
+  }
+  
+  .weather-info {
+    font-size: 1.1rem;
+  }
+  
+  .tabs-simple {
+    gap: 5px;
+  }
+  
+  .tab-simple {
+    padding: 8px 15px;
+    font-size: 0.85rem;
+  }
+}
